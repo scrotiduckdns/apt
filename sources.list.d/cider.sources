@@ -1,0 +1,5 @@
+Types: deb
+URIs: https://repo.cider.sh/apt
+Suites: stable
+Components: main
+Signed-By: /etc/apt/keyrings/cider.gpg

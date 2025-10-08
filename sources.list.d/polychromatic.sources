@@ -1,0 +1,5 @@
+Types: deb
+URIs: https://ppa.launchpadcontent.net/polychromatic/stable/ubuntu
+Suites: noble
+Components: main
+Signed-By: /etc/apt/keyrings/polychromatic.gpg

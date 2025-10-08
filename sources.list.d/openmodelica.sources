@@ -1,0 +1,6 @@
+Types: deb
+URIs: https://build.openmodelica.org/apt
+Suites: noble
+Components: stable
+Architectures: amd64
+Signed-By: /etc/apt/keyrings/openmodelica.gpg

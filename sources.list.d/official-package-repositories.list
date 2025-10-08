@@ -1,0 +1,7 @@
+deb https://mirrors.seas.harvard.edu/linuxmint-packages xia main upstream import backport 
+
+deb http://mirror.math.princeton.edu/pub/ubuntu noble main restricted universe multiverse
+deb http://mirror.math.princeton.edu/pub/ubuntu noble-updates main restricted universe multiverse
+deb http://mirror.math.princeton.edu/pub/ubuntu noble-backports main restricted universe multiverse
+
+deb http://security.ubuntu.com/ubuntu/ noble-security main restricted universe multiverse
